@@ -46,16 +46,3 @@ This project demonstrates full-stack engineering, real-time systems, and AI inte
 - **Voice Interface:** Vapi (Real-time Voice API)
 
 ---
-
-## 📸 Screenshots
-
-> *(Add screenshots or demo GIFs here for better presentation)*
-
----
-
-## ⚙️ Installation & Setup
-
-### 1️⃣ Clone the Repository
-```bash
-git clone https://github.com/Tushar264/AI-Mock-Interview-System.git
-cd ai-voice-interview-platform
